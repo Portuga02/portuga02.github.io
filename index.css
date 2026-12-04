@@ -529,3 +529,29 @@
             font-size: 12.5px;
             font-family: 'JetBrains Mono', monospace;
         }
+
+/* PERFIL E CONTATO */
+.role { font-family: 'JetBrains Mono', monospace; color: var(--moon); font-size: 15px; margin: 0 0 16px; }
+.actions { display: flex; flex-wrap: wrap; justify-content: center; gap: 12px; margin-top: 28px; }
+.btn { border: 1px solid var(--line); border-radius: 100px; padding: 12px 22px; color: var(--silver); text-decoration: none; font-size: 14px; font-weight: 500; }
+.btn:hover { border-color: var(--violet); }
+.btn.primary { background: var(--moon); border-color: var(--moon); color: var(--bg); }
+.btn:focus-visible, summary:focus-visible { outline: 2px solid var(--silver); outline-offset: 3px; }
+.stats { list-style: none; display: flex; flex-wrap: wrap; justify-content: center; gap: 28px; padding: 0; margin: 40px 0 0; color: var(--text-dim); font-size: 13px; }
+.stats b { font-family: 'Fraunces', serif; font-size: 26px; color: var(--silver); margin-right: 6px; }
+.hero { padding-bottom: 0; }
+h2.const-title { line-height: 1.2; }
+.grid.two { grid-template-columns: repeat(2, 1fr); }
+.legend { margin-top: 0; }
+summary { cursor: pointer; font-family: 'Fraunces', serif; font-size: 20px; color: var(--silver); }
+.sightings h3 { font-family: 'JetBrains Mono', monospace; font-size: 12px; color: var(--dim); text-transform: uppercase; margin: 28px 0 0; }
+.sightings .tag-row { margin-top: 12px; }
+.contact { margin-top: 96px; text-align: center; }
+@media (max-width: 640px) {
+    main { padding: 0 16px 72px; }
+    .hero { padding-top: 56px; }
+    .grid.two { grid-template-columns: 1fr; }
+    .phases { grid-template-columns: repeat(3, 1fr); row-gap: 20px; }
+    .tag { border-radius: 12px; }
+}
+.card .moon { margin: 0 0 0 auto; }

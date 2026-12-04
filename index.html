@@ -1,31 +1,105 @@
 <!DOCTYPE html>
 <html lang="pt-BR">
-
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Sky — Suíte de Projetos</title>
+    <title>Sávio Gomes da Silva · Desenvolvedor PHP e Java</title>
+    <meta name="description" content="Desenvolvedor PHP (Laravel) e Java (Spring Boot) no Recife. Projetos Sky Suíte e contato.">
+    <meta property="og:title" content="Sávio Gomes da Silva · Desenvolvedor PHP e Java">
+    <meta property="og:description" content="Laravel, Spring Boot, Angular e Vue.js. Conheça os projetos da Sky Suíte.">
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link
         href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,500;9..144,600;9..144,700&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&display=swap"
         rel="stylesheet">
-  <link rel="stylesheet" href="index.css">
+    <link rel="stylesheet" href="index.css">
 </head>
-
 <body>
-
-    <div id="stars"></div>
-
+    <div id="stars" aria-hidden="true"></div>
     <main>
-
-        <section class="hero">
-            <div class="eyebrow">Ecossistema de Software</div>
-            <h1>Sky <em>Suíte</em></h1>
-            <p class="tagline">Dezoito projetos, três constelações, um mesmo céu. Um roadmap técnico organizado por
-                senioridade — do rascunho conceitual à produção estável.</p>
-            <div class="author">Sávio Gomes da Silva</div>
-
+        <header class="hero">
+            <div class="eyebrow">Recife, PE · CLT ou PJ</div>
+            <h1>Sávio Gomes <em>da Silva</em></h1>
+            <p class="role">Desenvolvedor PHP e Java · Pleno/Sênior</p>
+            <p class="tagline">Modernizo e protejo sistemas, com experiência em justiça, governo, saúde e logística. Laravel, Spring Boot, Angular e Vue.js.</p>
+            <nav class="actions" aria-label="Contato">
+                <a class="btn primary" href="mailto:saviogomesdasilva@outlook.com.br">Enviar e-mail</a>
+                <a class="btn" href="https://www.linkedin.com/in/savio-gomes-da-silva" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+                <a class="btn" href="https://github.com/Portuga02" target="_blank" rel="noopener noreferrer">GitHub</a>
+            </nav>
+            <ul class="stats">
+                <li><b>4</b> projetos publicados</li>
+                <li><b>2</b> em desenvolvimento</li>
+                <li><b>15</b> no roadmap</li>
+            </ul>
+        </header>
+        <section class="constellation" id="projetos">
+            <div class="const-head">
+                <div class="const-icon">01 · NO AR</div>
+                <h2 class="const-title">Sky Suíte: projetos publicados</h2>
+                <p class="const-sub">Meu ecossistema de software. Clique em um cartão para abrir o projeto.</p>
+            </div>
+            <div class="grid two">
+                <a class="card flagship" href="https://skyradar.up.railway.app/" target="_blank" rel="noopener noreferrer">
+                    <div class="card-top"><span class="card-name">SkyRadar</span><div class="moon m-complete" aria-hidden="true"></div></div>
+                    <div class="card-spec">Monitoramento de alagamentos no Recife, com um API Gateway que cruza 3 fontes de dados em tempo real</div>
+                    <div class="card-status">Completo <span class="live-badge"><span class="dot"></span>ao vivo</span></div>
+                    <div class="card-note">API: Laravel 11 · Clean Architecture · DTOs · PostgreSQL<br>Web: Vue 3 · Leaflet.js · Tailwind · Vite · OpenWeatherMap + HG Brasil + Nominatim</div><div class="card-gap"><b>Acesso:</b> público, somente leitura. <b>Próximo passo:</b> camada hiperlocal com pontos de risco cruzados com a chuva ao vivo.</div>
+                </a>
+                <a class="card flagship" href="https://skycastpro.up.railway.app/" target="_blank" rel="noopener noreferrer">
+                    <div class="card-top"><span class="card-name">SkyCast PRO</span><div class="moon m-complete" aria-hidden="true"></div></div>
+                    <div class="card-spec">Meteorologia com desambiguação geográfica e alertas em tempo real</div>
+                    <div class="card-status">Completo <span class="live-badge"><span class="dot"></span>ao vivo</span></div>
+                    <div class="card-note">Laravel 11 · Vue 3 (Composition API) · Tailwind · Laravel Reverb (WebSockets) · OpenWeatherMap</div>
+                </a>
+                <a class="card flagship" href="https://skyflow.up.railway.app/" target="_blank" rel="noopener noreferrer">
+                    <div class="card-top"><span class="card-name">SkyFlow</span><div class="moon m-finishing" aria-hidden="true"></div></div>
+                    <div class="card-spec">Produtividade em formato SaaS, o núcleo da suíte</div>
+                    <div class="card-status">Finalizando <span class="live-badge"><span class="dot"></span>ao vivo</span></div>
+                    <div class="card-note">Laravel 10 · Blade + Livewire · Tailwind · PostgreSQL</div>
+                </a>
+                <a class="card flagship" href="https://skymaps.up.railway.app/" target="_blank" rel="noopener noreferrer">
+                    <div class="card-top"><span class="card-name">SkyMaps</span><div class="moon m-prototype" aria-hidden="true"></div></div>
+                    <div class="card-spec">Trânsito e rotas</div>
+                    <div class="card-status">Protótipo <span class="live-badge"><span class="dot"></span>ao vivo</span></div>
+                    
+                </a>
+            </div>
+        </section>
+        <section class="constellation" id="desenvolvimento">
+            <div class="const-head">
+                <div class="const-icon">02 · EM CONSTRUÇÃO</div>
+                <h2 class="const-title">Em desenvolvimento</h2>
+                <p class="const-sub">Front-ends prontos, com os próximos passos descritos.</p>
+            </div>
+            <div class="grid two">
+                <article class="card flagship">
+                    <div class="card-top"><span class="card-name">SkyChat</span><div class="moon m-dev" aria-hidden="true"></div></div>
+                    <div class="card-spec">Mensageria com foco em segurança. Meta: criptografia ponta a ponta (E2EE)</div>
+                    <div class="card-status">Em desenvolvimento </div>
+                    <div class="card-note">Front-end: Ionic/Angular<br>Back-end planejado: Java 21 · Spring Boot 3 · WebSocket (STOMP) · WebRTC · JWT</div><div class="card-gap"><b>Pronto:</b> 10 telas de front-end. <b>Próximo passo:</b> back-end Java com autenticação JWT e WebSocket.</div>
+                </article>
+                <article class="card flagship">
+                    <div class="card-top"><span class="card-name">SkyOrbit</span><div class="moon m-dev" aria-hidden="true"></div></div>
+                    <div class="card-spec">Gestão para psicologia: dashboard, agenda, prontuário e teleatendimento</div>
+                    <div class="card-status">Em desenvolvimento </div>
+                    <div class="card-note">Ionic/Angular</div><div class="card-gap"><b>Pronto:</b> 8 telas de front-end, validadas com build. <b>Antes de produção:</b> adequação à LGPD e ao CFP.</div>
+                </article>
+            </div>
+        </section>
+        <section class="constellation" id="experiencia">
+            <div class="const-head">
+                <div class="const-icon">03 · TRAJETÓRIA</div>
+                <h2 class="const-title">Experiência em destaque</h2>
+                <p class="const-sub">Três entregas profissionais.</p>
+            </div>
+            <div class="grid">
+<article class="card"><div class="card-name">TJMG · Montreal</div><div class="card-spec">Atuação no módulo de arrecadação financeira, em equipe Scrum de 11 pessoas.</div><div class="card-note">Java · Spring Boot · Hibernate · Angular · Oracle</div></article>
+<article class="card"><div class="card-name">Innovation · Alterdata</div><div class="card-spec">Migração de Laravel 5.5 para 10, correções de segurança e autenticação de API.</div><div class="card-note">PHP 8.1 · Laravel Sanctum · Docker</div></article>
+<article class="card"><div class="card-name">TiClinic · Ti.Saúde</div><div class="card-spec">Reconstrução do módulo de faturas, de monólito para microsserviços, com testes em 90%.</div><div class="card-note">Laravel 8 · Vue 2 · Quasar</div></article>
+            </div>
+        </section>
+        <section class="constellation">
             <div class="legend">
                 <div class="legend-title">Sistema de fases — do novo à cheia</div>
                 <div class="phases">
@@ -56,261 +130,10 @@
                 </div>
             </div>
         </section>
-
-        <!-- CONSTELAÇÃO 1 -->
-        <section class="constellation">
-            <div class="const-head">
-                <div class="const-icon">01 · UTILITÁRIOS &amp; GESTÃO</div>
-                <div class="const-title">Eficiência operacional</div>
-                <p class="const-sub">Ferramentas de produtividade, finanças e administração — a espinha dorsal prática
-                    da suíte.</p>
-            </div>
-            <div class="grid">
-
-                <a class="card flagship" href="https://skyflow.up.railway.app/" target="_blank"
-                    rel="noopener noreferrer">
-                    <div class="card-top"><span class="card-name">SkyFlow</span>
-                        <div class="moon m-complete"></div>
-                    </div>
-                    <div class="card-spec">Produtividade / SaaS (core da suíte)</div>
-                    <div class="card-status">Finalizando <span class="live-badge"><span class="dot"></span>ao
-                            vivo</span></div>
-                    <div class="card-note">Laravel 10 · Blade + Livewire · Tailwind · PostgreSQL</div>
-                </a>
-
-                <div class="card">
-                    <div class="card-top"><span class="card-name">SkyBuild</span>
-                        <div class="moon m-idea"></div>
-                    </div>
-                    <div class="card-spec">Engenharia e gestão de obras</div>
-                    <div class="card-status">Ideia</div>
-                </div>
-
-                <div class="card">
-                    <div class="card-top"><span class="card-name">SkyWallet</span>
-                        <div class="moon m-idea"></div>
-                    </div>
-                    <div class="card-spec">Finanças pessoais e câmbio (dólar)</div>
-                    <div class="card-status">Ideia</div>
-                </div>
-
-                <div class="card">
-                    <div class="card-top"><span class="card-name">SkyLibrary</span>
-                        <div class="moon m-idea"></div>
-                    </div>
-                    <div class="card-spec">Gestão de acervo literário</div>
-                    <div class="card-status">Ideia</div>
-                </div>
-
-                <div class="card">
-                    <div class="card-top"><span class="card-name">SkyAcademy</span>
-                        <div class="moon m-idea"></div>
-                    </div>
-                    <div class="card-spec">Gestão acadêmica</div>
-                    <div class="card-status">Ideia</div>
-                </div>
-
-                <div class="card">
-                    <div class="card-top"><span class="card-name">SkyTime</span>
-                        <div class="moon m-idea"></div>
-                    </div>
-                    <div class="card-spec">RH / ponto eletrônico</div>
-                    <div class="card-status">Ideia</div>
-                </div>
-
-                <div class="card">
-                    <div class="card-top"><span class="card-name">SkyLedger</span>
-                        <div class="moon m-idea"></div>
-                    </div>
-                    <div class="card-spec">Contabilidade e fluxo de caixa</div>
-                    <div class="card-status">Ideia</div>
-                </div>
-
-                <div class="card">
-                    <div class="card-top"><span class="card-name">SkyRent</span>
-                        <div class="moon m-idea"></div>
-                    </div>
-                    <div class="card-spec">Sistemas para locadoras</div>
-                    <div class="card-status">Ideia</div>
-                </div>
-
-            </div>
-        </section>
-
-        <!-- CONSTELAÇÃO 2 -->
-        <section class="constellation">
-            <div class="const-head">
-                <div class="const-icon">02 · GEOLOCALIZAÇÃO &amp; CLIMA</div>
-                <div class="const-title">Dados em tempo real</div>
-                <p class="const-sub">Monitoramento geográfico e meteorológico — a constelação mais madura, já com dois
-                    projetos em produção.</p>
-            </div>
-            <div class="grid">
-
-                <a class="card flagship" href="https://skycastpro.up.railway.app/" target="_blank"
-                    rel="noopener noreferrer">
-                    <div class="card-top"><span class="card-name">SkyCast PRO</span>
-                        <div class="moon m-complete"></div>
-                    </div>
-                    <div class="card-spec">Meteorologia de alta precisão — desambiguação geográfica e alertas em tempo
-                        real</div>
-                    <div class="card-status">Completo <span class="live-badge"><span class="dot"></span>ao vivo</span>
-                    </div>
-                    <div class="card-note">Laravel 11 + Vue 3 (Composition API) · Tailwind · Laravel Reverb (WebSockets)
-                        · OpenWeatherMap</div>
-                </a>
-
-                <a class="card flagship" href="https://skyradar.up.railway.app/" target="_blank"
-                    rel="noopener noreferrer">
-                    <div class="card-top"><span class="card-name">SkyRadar</span>
-                        <div class="moon m-complete"></div>
-                    </div>
-                    <div class="card-spec">Monitoramento de alagamento (Recife) — API Gateway cruzando 3 fontes de clima
-                        em tempo real</div>
-                    <div class="card-status">Completo <span class="live-badge"><span class="dot"></span>ao vivo</span>
-                    </div>
-                    <div class="card-note">API: Laravel 11 · Clean Architecture (Domain/Application/Infra) · DTO pattern
-                        · PostgreSQL<br>Web: Vue 3 · Leaflet.js · Tailwind · Vite · OpenWeatherMap + HG Brasil +
-                        Nominatim</div>
-                    <div class="card-gap">⚠ <b>Acesso:</b> público, somente leitura — sem login/Sanctum implementado.
-                        <b>Próximo passo:</b> camada hiperlocal (base própria de pontos de risco cruzada com chuva ao
-                        vivo).</div>
-                </a>
-
-                <a class="card" href="https://skymaps.up.railway.app/" target="_blank"
-                    rel="noopener noreferrer">
-                    <div class="card-top"><span class="card-name">SkyMaps</span>
-                        <div class="moon m-prototype"></div>
-                    </div>
-                    <div class="card-spec">Trânsito e rotas</div>
-                    <div class="card-status">Protótipo <span class="live-badge"><span class="dot"></span>ao vivo</span>
-                    </div>
-                </a>
-
-                <div class="card">
-                    <div class="card-top"><span class="card-name">SkyHorizon</span>
-                        <div class="moon m-idea"></div>
-                    </div>
-                    <div class="card-spec">Monitoramento aéreo</div>
-                    <div class="card-status">Ideia</div>
-                </div>
-
-                <div class="card">
-                    <div class="card-top"><span class="card-name">SkyBus</span>
-                        <div class="moon m-idea"></div>
-                    </div>
-                    <div class="card-spec">GPS de ônibus em tempo real</div>
-                    <div class="card-status">Ideia</div>
-                </div>
-
-                <div class="card">
-                    <div class="card-top"><span class="card-name">SkyDriver</span>
-                        <div class="moon m-idea"></div>
-                    </div>
-                    <div class="card-spec">Mobilidade, foco no motorista</div>
-                    <div class="card-status">Ideia</div>
-                </div>
-
-                <div class="card">
-                    <div class="card-top"><span class="card-name">SkySign</span>
-                        <div class="moon m-idea"></div>
-                    </div>
-                    <div class="card-spec">Sinalização viária colaborativa — reporte de placas ausentes, danificadas ou
-                        sujas</div>
-                    <div class="card-status">Ideia</div>
-                </div>
-
-            </div>
-        </section>
-
-        <!-- CONSTELAÇÃO 3 -->
-        <section class="constellation">
-            <div class="const-head">
-                <div class="const-icon">03 · COMUNICAÇÃO, SAÚDE &amp; EVENTOS</div>
-                <div class="const-title">Interação humana &amp; dados sensíveis</div>
-                <p class="const-sub">Mensageria, saúde mental e segurança — a constelação com maior exigência de
-                    conformidade (LGPD, CFP).</p>
-            </div>
-            <div class="grid">
-
-                <div class="card flagship">
-                    <div class="card-top"><span class="card-name">SkyChat</span>
-                        <div class="moon m-dev"></div>
-                    </div>
-                    <div class="card-spec">Mensageria segura, ponta a ponta (E2EE)</div>
-                    <div class="card-status">Em desenvolvimento</div>
-                    <div class="card-note">Java 21 + Spring Boot 3 · Ionic/Angular · WebSocket (STOMP) · WebRTC · JWT
-                    </div>
-                    <div class="card-gap">✅ <b>Frontend:</b> 10 telas completas (login, conversas com split view
-                        desktop, chat, chamada de voz/vídeo, contatos, arquivos, configurações). <b>Próximo passo:</b>
-                        backend Java — autenticação JWT e WebSocket reais.</div>
-                </div>
-
-                <div class="card flagship">
-                    <div class="card-top"><span class="card-name">SkyOrbit</span>
-                        <div class="moon m-dev"></div>
-                    </div>
-                    <div class="card-spec">Psicologia — fases da lua. Dashboard, agenda, prontuário e teleatendimento
-                    </div>
-                    <div class="card-status">Em desenvolvimento</div>
-                    <div class="card-note">Ionic/Angular · sidebar + área de conteúdo clara (identidade clínica)</div>
-                    <div class="card-gap">✅ <b>Frontend:</b> 8 telas completas e projeto validado com build real (login,
-                        dashboard, pacientes, prontuário por abas, agenda, financeiro, teleatendimento, configurações).
-                        <b>Atenção:</b> exige conformidade LGPD/CFP antes de produção — prontuário é dado sensível.
-                    </div>
-                </div>
-
-                <div class="card">
-                    <div class="card-top"><span class="card-name">SkyClinic</span>
-                        <div class="moon m-idea"></div>
-                    </div>
-                    <div class="card-spec">Logística médica</div>
-                    <div class="card-status">Ideia</div>
-                </div>
-
-                <div class="card">
-                    <div class="card-top"><span class="card-name">SkyStadium</span>
-                        <div class="moon m-idea"></div>
-                    </div>
-                    <div class="card-spec">Segurança em estádios</div>
-                    <div class="card-status">Ideia</div>
-                </div>
-
-                <div class="card">
-                    <div class="card-top"><span class="card-name">SkyNet</span>
-                        <div class="moon m-idea"></div>
-                    </div>
-                    <div class="card-spec">Gestão de infraestrutura e redes</div>
-                    <div class="card-status">Ideia</div>
-                </div>
-
-                <div class="card">
-                    <div class="card-top"><span class="card-name">SkyFit</span>
-                        <div class="moon m-idea"></div>
-                    </div>
-                    <div class="card-spec">Saúde e exercícios</div>
-                    <div class="card-status">Ideia</div>
-                </div>
-
-            </div>
-        </section>
-
-        <!-- NOVOS AVISTAMENTOS -->
-        <section class="sightings">
-            <div class="const-icon">☄ AVISTAMENTOS RECENTES</div>
-            <div class="const-title">Novas estrelas no radar</div>
-            <p class="const-sub">Ideias em observação — ainda sem constelação definitiva.</p>
-            <div class="tag-row">
-                <span class="tag"><b>SkyEstoque</b> — gestão de estoque (nome em revisão)</span>
-                <span class="tag"><b>SkyPulse</b> — monitoramento de saúde e wearables</span>
-                <span class="tag"><b>SkyVault</b> — cofre digital de documentos e senhas</span>
-                <span class="tag"><b>SkyEvent</b> — gestão de eventos e ingressos</span>
-                <span class="tag"><b>SkyLearn</b> — mentoria e cursos online</span>
-                <span class="tag"><b>SkyEcho</b> — podcasts e rádio</span>
-            </div>
-        </section>
-
-        <!-- INFRA AO VIVO -->
+        <details class="sightings">
+            <summary>Roadmap: 15 ideias planejadas e 6 em observação</summary>
+            <h3>Utilitários e gestão</h3><div class="tag-row"><span class="tag"><b>SkyBuild</b> · engenharia e gestão de obras</span><span class="tag"><b>SkyWallet</b> · finanças pessoais e câmbio</span><span class="tag"><b>SkyLibrary</b> · acervo literário</span><span class="tag"><b>SkyAcademy</b> · gestão acadêmica</span><span class="tag"><b>SkyTime</b> · RH e ponto eletrônico</span><span class="tag"><b>SkyLedger</b> · contabilidade e fluxo de caixa</span><span class="tag"><b>SkyRent</b> · sistemas para locadoras</span></div><h3>Geolocalização e mobilidade</h3><div class="tag-row"><span class="tag"><b>SkyHorizon</b> · monitoramento aéreo</span><span class="tag"><b>SkyBus</b> · GPS de ônibus em tempo real</span><span class="tag"><b>SkyDriver</b> · mobilidade para motoristas</span><span class="tag"><b>SkySign</b> · sinalização viária colaborativa</span></div><h3>Saúde, segurança e infraestrutura</h3><div class="tag-row"><span class="tag"><b>SkyClinic</b> · logística médica</span><span class="tag"><b>SkyStadium</b> · segurança em estádios</span><span class="tag"><b>SkyNet</b> · infraestrutura e redes</span><span class="tag"><b>SkyFit</b> · saúde e exercícios</span></div><h3>Em observação</h3><div class="tag-row"><span class="tag"><b>SkyEstoque</b> · gestão de estoque</span><span class="tag"><b>SkyPulse</b> · saúde e wearables</span><span class="tag"><b>SkyVault</b> · cofre de documentos e senhas</span><span class="tag"><b>SkyEvent</b> · eventos e ingressos</span><span class="tag"><b>SkyLearn</b> · mentoria e cursos</span><span class="tag"><b>SkyEcho</b> · podcasts e rádio</span></div>
+        </details>
         <div class="infra">
             <div class="infra-label">Infraestrutura · Railway</div>
             <div class="infra-nodes">
@@ -322,15 +145,19 @@
                     rel="noopener noreferrer"><span class="dot"></span> skymaps</a>
                 <a class="node" href="https://skycast-production.up.railway.app/" target="_blank"
                     rel="noopener noreferrer"><span class="dot"></span> skycast</a>
-                      <a class="node" href="https://skycast-production.up.railway.app/" target="_blank"
-                    rel="noopener noreferrer"><span class="dot"></span> skygroceries</a>
             </div>
         </div>
-
-        <footer>sky.suite — roadmap visual de senioridade · atualizado em agosto de 2026</footer>
-
+        <section class="contact">
+            <h2 class="const-title">Vamos conversar?</h2>
+            <p class="tagline">Disponível para início imediato. Inglês técnico.</p>
+            <nav class="actions" aria-label="Contato">
+                <a class="btn primary" href="mailto:saviogomesdasilva@outlook.com.br">Enviar e-mail</a>
+                <a class="btn" href="https://www.linkedin.com/in/savio-gomes-da-silva" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+                <a class="btn" href="https://github.com/Portuga02" target="_blank" rel="noopener noreferrer">GitHub</a>
+            </nav>
+        </section>
+        <footer>sky.suite · atualizado em dezembro de 2026</footer>
     </main>
-
     <script>
         const starLayer = document.getElementById('stars');
         const total = window.innerWidth < 600 ? 60 : 120;
@@ -343,7 +170,5 @@
             starLayer.appendChild(s);
         }
     </script>
-
 </body>
-
 </html>
